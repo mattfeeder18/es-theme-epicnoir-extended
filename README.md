@@ -76,8 +76,9 @@ Game screenshots are not included within the theme. You can scrape your own - yo
 
 ###### [back to top](https://github.com/mattfeeder18/es-theme-epicnoir-extended#es-theme-epicnoir-extended)
 
-## Fully Supported Systems (with system images, logos, metadata) :
-**Systems:**
+## Fully supported systems (with system images, logos, metadata) :
+**Systems:**\
+*Work in progress, more being added regularly*
 |Folder name|System|
 |:---|:---|
 |3do|Panasonic 3DO|
@@ -138,6 +139,7 @@ Game screenshots are not included within the theme. You can scrape your own - yo
 |gx4000|Amstrad GX4000|
 |hyperscan|Mattel HyperScan|
 |intellivision|Mattel Intellivision|
+|lindbergh|Sega Lindbergh|
 |loopy|Casio Loopy|
 |macintosh|Apple Macintosh 128K|
 |mark3|Sega Mark III|
@@ -145,11 +147,15 @@ Game screenshots are not included within the theme. You can scrape your own - yo
 |megacd|Sega Mega-CD|
 |megadrive|Sega Mega Drive|
 |megaduck|Welback Mega Duck|
+|model2|Sega Model 2|
+|model3|Sega Model 3|
 |moto|Thomson MO/TO|
 |msx|Microsoft MSX|
 |msx2|Microsoft MSX2|
 |myvision|Nichibutsu My Vision|
 |n64|Nintendo 64|
+|naomi|Sega NAOMI|
+|naomi2|Sega NAOMI 2|
 |nds|Nintendo DS|
 |ndsi|Nintendo DSi|
 |neogeo|SNK Neo Geo AES|
@@ -162,6 +168,8 @@ Game screenshots are not included within the theme. You can scrape your own - yo
 |oric|Tangerine Oric|
 |palm|Palm OS|
 |pc|Microsoft MS-DOS|
+|pc88|NEC PC-8800 Series|
+|pc98|NEC PC-9800 Series|
 |pce-cd|NEC CD-ROM²|
 |pcengine|NEC PC Engine|
 |pcfx|NEC PC-FX|
@@ -195,6 +203,7 @@ Game screenshots are not included within the theme. You can scrape your own - yo
 |tg16|NEC TurboGrafx-16|
 |tg-cd|NEC TurboGrafx-CD|
 |ti99|Texas Instruments TI-99/4|
+|triforce|Sega / Nintendo / Namco Triforce|
 |trs-80|Tandy TRS-80|
 |turboduo|NEC TurboDuo|
 |vc4000|Interton VC 4000|
@@ -222,22 +231,7 @@ Game screenshots are not included within the theme. You can scrape your own - yo
 |power|RetroPie Power|
 |retropie|RetroPie Options|
 
-**Genres:**
-|Folder name|Genre|
-|:---|:---|
-|action|Action|
-|adventure|Adventure|
-|btmups|Beat 'em up|
-|fighting|Fighting|
-|fixedscreen|Fixed Screen|
-|kids|Kids|
-|lightgun|Lightgun|
-|platformers|Platformer|
-|puzzle|Puzzle|
-|racing|Racing|
-|rpgs|RPG|
-|shmups|Shoot 'em up|
-|sports|Sports|
-|strategy|Strategy|
+**Genres:**\
+*Coming soon*
 
 ###### [back to top](https://github.com/mattfeeder18/es-theme-epicnoir-extended#es-theme-epicnoir-extended)
